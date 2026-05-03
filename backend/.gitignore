@@ -1,0 +1,421 @@
+# ========================================
+# Python / Django
+# ========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+*.sqlite
+*.sqlite3
+*.db
+
+# Django static files (collected)
+staticfiles/
+static_root/
+
+# Django media files
+media/
+media_root/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+celerybeat.db
+
+# ========================================
+# Environment & Configuration Files
+# ========================================
+
+# Environment variables (CRITICAL - contains sensitive data)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*
+config.env
+*.env
+!*.env.example
+
+# Configuration files with sensitive data
+config.env
+*.conf
+!django.conf
+telegram_bot.conf
+
+# Secrets and credentials
+secrets.txt
+secrets.json
+credentials.json
+*.key
+*.pem
+*.cert
+*.crt
+
+# ========================================
+# Virtual Environments
+# ========================================
+
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+virtualenv/
+.venv/
+
+# ========================================
+# IDE & Editor Files
+# ========================================
+
+# PyCharm / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ========================================
+# OS Generated Files
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+*.stackdump
+[Dd]esktop.ini
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ========================================
+# Logs & Temporary Files
+# ========================================
+
+# Log files
+logs/
+*.log
+*.log.*
+log/
+*.out
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*.cache
+
+# ========================================
+# Project Specific Files
+# ========================================
+
+# Database files
+db.sqlite3
+db.sqlite3-journal
+*.sqlite
+*.sqlite3
+*.db
+
+# Backup files
+backups/
+*.backup
+*.bak
+*.old
+
+# X-UI related files (may contain credentials)
+xui_credentials.json
+xui_config.json
+*.xui
+
+# Telegram bot tokens and sensitive data
+bot_tokens.txt
+secrets.txt
+*.token
+*.secret
+
+# Payment receipts and sensitive images
+receipts/
+payment_images/
+*.receipt.*
+
+# ========================================
+# Scripts & Automation Files
+# ========================================
+
+# Shell scripts (may contain sensitive paths/credentials)
+# Note: Keep setup scripts but ignore ones with sensitive data
+# *.sh
+# *.ps1
+
+# Service files (may contain sensitive configuration)
+# services/*.service
+# But keep template files if needed
+
+# ========================================
+# Static & Media Files
+# ========================================
+
+# Collected static files
+staticfiles/
+static_root/
+static_collected/
+
+# User uploaded media
+media/
+media_root/
+uploads/
+user_uploads/
+
+# ========================================
+# Testing & Development
+# ========================================
+
+# Test files
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+test-results/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ========================================
+# Build & Deployment
+# ========================================
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Deployment files
+deploy/
+deployment/
+*.deploy
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# ========================================
+# Node.js (if any frontend components)
+# ========================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log*
+
+# ========================================
+# Other
+# ========================================
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PEP 582
+__pypackages__/
+
+# pdm
+.pdm.toml
+
+# ========================================
+# Project Specific - VPN Bot
+# ========================================
+
+# Fix scripts (temporary)
+fix_*.py
+*_fix.py
+*_fix_*.py
+
+# Test/check scripts output
+check_*.log
+test_*.log
+
+# Inbound check results
+inbound_*.json
+inbound_*.log
+
+# Server configuration backups
+server_configs/
+*.server.config
+
+# Celery results
+celery_results/
+celerybeat-schedule.db
+
+# Redis dumps (if using Redis)
+dump.rdb
+
+# ========================================
+# Keep These Files (Important)
+# ========================================
+
+# Keep example config files
+!*.env.example
+!config.env.example
+!django.conf
+
+# Keep requirements
+!requirements.txt
+!requirements*.txt
+
+# Keep README files
+!README*.md
+!*.md
+
+# Keep setup scripts (but review for sensitive data)
+# !setup_*.sh
+# !install_*.sh
+
+# Keep service templates (if needed)
+# !services/*.service.example
